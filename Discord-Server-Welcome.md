@@ -11,7 +11,7 @@ This is the wiki for the Open Internet Community Discord Server.
 * Please discuss only relevant topics on the respective channels
 * Please request for new channels to be added in the #requests channel
 * List of all channels are found in #index
-* Any violation of these will result in Ban & Kick
+* Any violation of these Rules will result in Ban & Kick
 
 If you have any queries, requests or reports contact @ChannelAdmin #requests.
 
